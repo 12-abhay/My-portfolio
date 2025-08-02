@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="logo">MyPortfolio</h1>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="menuToggle">☰</div>
+    <div class="dark-mode-toggle">
+      <input type="checkbox" id="darkModeToggle">
+      <label for="darkModeToggle">🌙</label>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <h2>Hello, I'm <span>Abhay Yadav</span></h2>
+    <p>Web Developer | Designer | Learner</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer creating modern, responsive websites with clean design and interactivity.</p>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <h2>My Projects</h2>
+    <div class="project-cards">
+      <div class="card">Portfolio Website</div>
+      <div class="card">E-commerce Landing Page</div>
+      <div class="card">Blog Platform</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Abhay Yadav" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
